@@ -11,9 +11,9 @@
   app-repoet er parkeret, så de to ikke kan drive fra hinanden. Udseendet
   ligger i jura.css, fælles med handelsbetingelser.html.
 
-  Nyt 6/12: de nødvendige cookies (shoppens cfhoy_visit, betalingsudbyderens __stripe_mid/__stripe_sid)
-  står nu i cookieafsnittet - før stod der, at der intet skete ved nej. IKKE set i en browser 6/12:
-  listen bygger på docs/meta-capi.md og Stripes egen dokumentation.
+  Nyt 6/12: betalingsudbyderens cookies (__stripe_mid/__stripe_sid) står nu i cookieafsnittet -
+  før stod der, at der intet skete ved nej. IKKE set i en browser 6/12: listen bygger på Stripes
+  egen dokumentation. Shoppen kører på platformen (ikke ClickFunnels), så cfhoy_visit er ikke med.
 
   Nyt 16/10: ordrebekræftelsen og velkomstmailen kommer fra os (Arytmi), ikke fra shoppen -
   Kennet 14-15/10. Mailtjenesten får nu ordrens indhold; shoppen sender kun nyhedsmails.
@@ -60,7 +60,7 @@
       <h2 id="kort-fortalt">Kort fortalt</h2>
       <ul>
         <li>Vi bruger dine oplysninger til at levere madrassen og til at Arytmi-appen virker. <strong>Vi sælger dem ikke.</strong></li>
-        <li>I shoppen bruger vi kun cookies til annoncer (fra Meta), <strong>hvis du siger ja til det.</strong> De få cookies, der skal til, for at shoppen og betalingen virker, sættes uanset. Intet fra appen går til annoncer.</li>
+        <li>I shoppen bruger vi kun cookies til annoncer (fra Meta), <strong>hvis du siger ja til det.</strong> Betalingsudbyderens cookies mod kortsvindel sættes uanset. Intet fra appen går til annoncer.</li>
         <li>Vi ser aldrig dine kortoplysninger, og vi læser ikke med i din planlægning.</li>
         <li>Din placering gemmes ikke — kun det startpunkt, du selv vælger, og kun omtrentligt.</li>
         <li>Du kan altid slette din konto i appen eller ved at skrive til os.</li>
@@ -107,7 +107,7 @@
 
     <h2 id="cookies">Cookies og Meta i shoppen</h2>
     <p>Første gang du besøger shoppen på afsted.arytmi.com, spørger vi, om vi må bruge cookies fra <strong>Meta</strong> (Facebook og Instagram). Siger du <strong>Nej tak</strong>, eller svarer du ikke, bliver Metas pixel ikke indlæst, og vi sender intet til Meta. Shoppen virker lige godt, uanset hvad du vælger.</p>
-    <p><strong>Nogle få cookies er nødvendige og sættes uanset dit valg:</strong> shoppens egen cookie, der holder sammen på dit besøg, og betalingsudbyderens cookies, der beskytter mod svindel med betalingskort. De bruges ikke til annoncer. De står på listen nedenfor.</p>
+    <p><strong>Betalingsudbyderens cookies er nødvendige og sættes uanset dit valg.</strong> De beskytter mod svindel med betalingskort og bruges ikke til annoncer. De står på listen nedenfor.</p>
     <p><strong>Siger du Ja tak</strong>, indlæser shoppen Metas pixel, et lille stykke kode fra Meta. Den sætter cookies i din browser og fortæller Meta, hvilke sider i shoppen du ser, om du går til betalingen, og om du køber og for hvor meget. Meta får samtidig din IP-adresse og oplysninger om din browser og kan koble det med din Facebook- eller Instagram-profil, hvis du har en. Vi bruger det til at se, hvilke annoncer der fører til et køb, og til at vise vores annoncer til dem, der sandsynligvis er interesserede, fx igen til dig, hvis du har kigget uden at købe.</p>
     <p><strong>Når du har sagt ja, sender vi også direkte fra vores server til Meta</strong> (Metas Conversions API), så målingen virker, selv om din browser blokerer pixelen. Det gælder de samme hændelser: sidevisninger, at du går til betalingen, at du udfylder en formular, og at du køber. Ved en formular eller et køb sender vi din <strong>mailadresse, dit telefonnummer, dit for- og efternavn og dit land</strong> som en uigenkendelig kode (hashet med SHA-256), sammen med din IP-adresse, oplysninger om din browser og Metas cookies. Meta kan ikke læse koden, men kan sammenligne den med oplysninger, Meta allerede har, og på den måde se, om købet kom fra en annonce. Siger du nej, sender vi intet af det.</p>
     <p><strong>Vi sender aldrig din adresse eller noget fra appen til Meta.</strong></p>
@@ -116,11 +116,10 @@
       <li><strong>Dit valg</strong> (fra Arytmi, 6 måneder): om du har sagt ja eller nej, så vi ikke spørger hver gang. Det sendes ingen steder hen.</li>
       <li><strong>_fbp</strong> (fra Meta, 90 dage): kender din browser igen fra besøg til besøg. Kun hvis du har sagt ja.</li>
       <li><strong>_fbc</strong> (fra Meta, 90 dage): husker, hvilken annonce du kom fra. Kun hvis du har sagt ja og kom fra en annonce.</li>
-      <li><strong>cfhoy_visit</strong> (fra vores shop): et tilfældigt nummer for dit besøg, som shoppen bruger til at holde sammen på besøget frem til købet. Nødvendig, sættes uanset dit valg.</li>
       <li><strong>__stripe_mid</strong> (1 år) og <strong>__stripe_sid</strong> (30 minutter) (fra vores betalingsudbyder): bruges til at opdage og forhindre svindel med betalingskort. Nødvendige, sættes når betalingen indlæses, uanset dit valg.</li>
     </ul>
     <p>Er du logget ind på Facebook eller Instagram i samme browser, kan Meta også bruge sine egne cookies dér. Det står i Metas egen politik.</p>
-    <p><strong>Retsgrundlag:</strong> for Metas cookies dit samtykke (cookiebekendtgørelsens § 3 og databeskyttelses&shy;forordningens artikel 6, stk. 1, litra a). De nødvendige cookies kræver ikke samtykke, fordi shoppen og betalingen ikke kan fungere sikkert uden dem.</p>
+    <p><strong>Retsgrundlag:</strong> for Metas cookies dit samtykke (cookiebekendtgørelsens § 3 og databeskyttelses&shy;forordningens artikel 6, stk. 1, litra a). Betalingsudbyderens cookies kræver ikke samtykke, fordi betalingen ikke kan fungere sikkert uden dem.</p>
     <p><strong>Meta og vi er fælles dataansvarlige</strong> for at indsamle oplysningerne i shoppen og sende dem til Meta. Det, Meta bagefter gør med dem, er Metas eget ansvar. Se <a href="https://www.facebook.com/privacy/policy" rel="noopener">Metas privatlivspolitik</a>. Vil du bruge dine rettigheder, kan du skrive til os eller til Meta.</p>
     <p><strong>Træk dit ja tilbage når som helst:</strong> tryk <strong>Cookies</strong> nederst på siderne i shoppen, og vælg <strong>Nej tak</strong>. Så sletter vi Metas cookies i shoppen, og pixelen bliver ikke indlæst igen. Det ændrer ikke det, Meta allerede har fået. Efter 6 måneder spørger vi igen.</p>
 
